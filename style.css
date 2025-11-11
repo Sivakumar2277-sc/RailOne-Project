@@ -1,0 +1,400 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body{
+    width: 100%;
+    height: 100%;
+}
+
+.icon{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    gap: 16px;
+    padding: 10px 16px;
+    
+}
+.languageIcon,
+.rainlOneLogo,
+.notificationIcon{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.languageIconImg,
+.notificationIconImg{
+
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+    display: block;
+    cursor: pointer;
+    transition: transform 120ms ease, filter 120ms ease;
+}
+
+.rainlOneLogoImg{
+    height: 70px; 
+    width: auto;
+    object-fit: contain;
+    display: block;
+}
+
+.languageIconImg, .notificationIconImg{
+    border-radius: 50%;
+    border: 2px solid rgba(71,63,63,0.6);
+    padding: 2px;
+}
+
+.languageIcon img:hover,
+.notificationIcon img:hover{
+    transform: translateY(-2px);
+    filter: brightness(1.12);
+}
+
+@media (max-width: 480px){
+    .languageIcon img,
+    .notificationIcon img{
+        width: 28px;
+        height: 28px;
+    }
+
+    .rainlOneLogo img{
+        height: 36px;
+    }
+    .Icon{ padding: 8px 12px; gap: 10px; }
+}
+
+.userName{
+    font-size: 15px;
+    font-weight: 500;
+    color: #464242;
+    margin-left: 8px;
+    margin-top: 5px;
+}   
+.headings{
+    font-size: 18px;
+    font-weight: 600;
+    color: #333333;
+    margin-left: 8px;
+    margin-top: 10px;
+}
+
+/* Mobile-first card layout */
+.card {
+    width: 100%;
+    padding: 12px;
+    display: flex;
+    flex-direction: row; 
+    align-items: center;
+    gap: 16px;
+    background-color: #f8f8f8;
+    margin-bottom: 16px;
+}
+
+.card > div {
+    width: 100%;
+    max-width: 320px;  /* Limit width on mobile for readability */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: white;
+    padding: 12px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.reservedImage,
+.unreservedImage,
+.platformImage {
+    width: 100%;
+    height: 120px;
+    border-radius: 12px;
+    object-fit: cover;
+    display: block;
+}
+
+.card p {
+    margin-top: 12px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #333;
+    text-align: center;
+}
+
+/*tablet breakpoint */
+@media (min-width: 768px) {
+    .card {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 16px;
+        gap: 20px;
+    }
+
+    .card > div {
+        width: calc(50% - 20px); 
+        max-width: 280px;
+    }
+}
+
+/* Desktop breakpoint */
+@media (min-width: 1024px) {
+    .card {
+        flex-direction: row;
+        flex-wrap: nowrap;
+        max-width: 1200px;
+        margin: 16px auto;
+        gap: 24px;
+    }
+
+    .card > div {
+        width: calc(33.333% - 16px); 
+    }
+    
+    .card > div:hover {
+        transform: translateY(-2px);
+        transition: transform 0.2s ease;
+    }
+}
+
+.MoreOfferingsSection {
+    width: 100%;
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 16px;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+    justify-items: center;  
+} 
+
+.offercard {
+    width: 100%;
+    max-width: 280px;  /* Limit maximum width */
+    min-height: 160px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 16px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    cursor: pointer;
+}
+
+/* Give each offer card its own background color (mobile-first) */
+.MoreOfferingsSection .offercard:nth-child(1) { background-color: #FFECEA; }
+.MoreOfferingsSection .offercard:nth-child(2) { background-color: #FFF6EA; }
+.MoreOfferingsSection .offercard:nth-child(3) { background-color: #FFFCE8; }
+.MoreOfferingsSection .offercard:nth-child(4) { background-color: #E8F9EE; }
+.MoreOfferingsSection .offercard:nth-child(5) { background-color: #E8F6FF; }
+.MoreOfferingsSection .offercard:nth-child(6) { background-color: #F0EAF9; }
+.MoreOfferingsSection .offercard:nth-child(7) { background-color: #FFF0F7; }
+.MoreOfferingsSection .offercard:nth-child(8) { background-color: #EAFDEE; }
+
+.offercard:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.offercard img {
+    width: 64px;
+    height: 64px;
+    object-fit: contain;
+}
+
+.offercard p {
+    font-size: 14px;
+    font-weight: 500;
+    color: #333;
+    text-align: center;
+    margin: 0;
+}
+
+/* Tablet (2 columns) */
+@media (min-width: 600px) {
+    .MoreOfferingsSection {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+}
+
+/* Tablet landscape (3 columns) */
+@media (min-width: 900px) {
+    .MoreOfferingsSection {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* Desktop (4 columns) */
+@media (min-width: 1024px) {
+    .MoreOfferingsSection {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 24px;
+        padding: 24px;
+    }
+    
+    .offercard img {
+        width: 72px;
+        height: 72px;
+    }
+}
+
+/* "Do you know" card section - mobile-first */
+.do-you-know-card{
+    width: 100%;
+    max-width: 1200px;
+    margin: 16px auto;
+    padding: 12px;
+    display: grid;
+    grid-template-columns: 1fr; /* single column on mobile */
+    gap: 12px;
+}
+
+.do-you-know-card .image{
+    background: #fff;
+    border-radius: 12px;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    align-items: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+.do-you-know-card .image img{
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.do-you-know-card .image .text{
+    font-size: 14px;
+    color: #333;
+    text-align: center;
+}
+
+@media (min-width: 600px){
+    .do-you-know-card{ grid-template-columns: repeat(2, 1fr); gap: 16px; }
+}
+
+@media (min-width: 1024px){
+    .do-you-know-card{ grid-template-columns: repeat(4, 1fr); gap: 20px; }
+    .do-you-know-card .image img{ height: 140px; }
+}
+
+/* Follow Us Section */
+.FollowUs {
+    width: 100%;
+    max-width: 1200px;
+    margin: 24px auto;
+    padding: 16px;
+}
+
+.bg-image {
+    background-image: url('godavariTrain.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 300px;
+    width: 100%;
+    border-radius: 12px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Dark overlay for better icon visibility */
+.bg-image::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.3);
+    border-radius: 12px;
+    z-index: 1;
+}
+
+.social-icons {
+    display: flex;
+    gap: 24px;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    z-index: 2;
+    flex-wrap: wrap;
+}
+
+.social-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 64px;
+    height: 64px;
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 50%;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    cursor: pointer;
+}
+
+.social-link:hover {
+    transform: scale(1.1) translateY(-4px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+}
+
+.social-logo {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+}
+
+/* Mobile responsive */
+@media (max-width: 480px) {
+    .bg-image {
+        height: 250px;
+        padding: 16px;
+    }
+
+    .social-icons {
+        gap: 16px;
+    }
+
+    .social-link {
+        width: 56px;
+        height: 56px;
+    }
+
+    .social-logo {
+        width: 32px;
+        height: 32px;
+    }
+}
+
+/* Tablet responsive */
+@media (min-width: 768px) {
+    .bg-image {
+        height: 350px;
+    }
+
+    .social-icons {
+        gap: 32px;
+    }
+}
